@@ -1,0 +1,11 @@
+.guestbook{padding:90px max(calc((100vw - 1260px)/2),6vw) 96px;background:#efede6;border-top:1px solid rgba(197,61,59,.25)}
+.guestbook .section-label{color:#a7433f}
+.guestbook .label-rule{background:rgba(197,61,59,.28)}
+.guestbook-inner{display:flex;align-items:end;justify-content:space-between;gap:36px;padding-top:42px}
+.guestbook-kicker{margin:0 0 18px;color:#a7433f;font:10px 'DM Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+.guestbook h2{margin:0;color:#292621;font:500 clamp(42px,6vw,76px)/1 'Playfair Display',Georgia,serif;letter-spacing:-.045em}
+.guestbook h2 em{color:#c53d3b}
+.guestbook-copy{max-width:620px;margin:20px 0 0;color:#66615a;font:14px/1.8 'Manrope',Arial,sans-serif}
+.guestbook-button{display:inline-flex;flex:none;padding:16px 20px;background:#c53d3b;color:#fff;border:1px solid #c53d3b;text-decoration:none}
+.guestbook-button span{margin-left:18px}
+@media(max-width:620px){.guestbook{padding:65px 5vw 72px}.guestbook-inner{align-items:flex-start;flex-direction:column;padding-top:28px}.guestbook-button{width:100%;justify-content:space-between}}
