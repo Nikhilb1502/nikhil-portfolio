@@ -1,0 +1,16 @@
+name: Visitor note
+description: Leave a public note for Nikhil
+title: "Visitor note"
+body:
+  - type: markdown
+    attributes:
+      value: >
+        Thanks for visiting. This note will be publicly visible in the portfolio's GitHub repository, along with your GitHub username. Please do not include private or sensitive information.
+  - type: textarea
+    id: note
+    attributes:
+      label: Your note
+      description: Share a thought, question, or feedback for Nikhil.
+      placeholder: Write your note here...
+    validations:
+      required: true
