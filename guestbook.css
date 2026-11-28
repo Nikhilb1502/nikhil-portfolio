@@ -10,8 +10,9 @@
 .guestbook-button span{margin-left:18px}
 @media(max-width:620px){.guestbook{padding:65px 5vw 72px}.guestbook-inner{align-items:flex-start;flex-direction:column;padding-top:28px}.guestbook-button{width:100%;justify-content:space-between}}
 
-.pass-photo{overflow:hidden;isolation:isolate}
-.pass-photo img{display:block;width:100%;height:100%;min-height:245px;object-fit:cover;object-position:50% 35%;filter:saturate(.78) contrast(1.03);transition:clip-path 1s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1);clip-path:inset(0 round 2px)}
+.pass-photo{height:245px;min-height:0;overflow:hidden;isolation:isolate}
+.pass-photo:before,.pass-photo:after{display:none}
+.pass-photo img{position:absolute;inset:0;display:block;width:100%;height:100%;min-height:0;object-fit:cover;object-position:50% 35%;filter:saturate(.78) contrast(1.03);transition:clip-path 1s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1);clip-path:inset(0 round 2px);border:0;border-radius:0;box-shadow:none}
 .pass-photo:hover img{transform:scale(1.035)}
 .pass-photo>i{z-index:2}
 .note-form{width:min(100%,550px);display:grid;gap:11px;padding:25px;background:rgba(255,255,255,.45);border:1px solid rgba(197,61,59,.25)}
