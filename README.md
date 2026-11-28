@@ -1,10 +1,10 @@
-# Nikhil B — Portfolio Website
+# Nikhil B — Portfolio
 
-A deployable, responsive portfolio site built with plain HTML, CSS, and JavaScript. There is no build step, framework, or required package install. The project is designed to work on GitHub Pages, Netlify, or any static web host.
+A responsive portfolio built with plain HTML, CSS, and JavaScript. No build step or package install is required.
 
 ## Preview locally
 
-Open `index.html` in a browser. For a local web server, from this folder run:
+Open `index.html` in a browser, or run a local server from this folder:
 
 ```bash
 python -m http.server 8000
@@ -14,37 +14,30 @@ Then visit `http://localhost:8000`.
 
 ## Publish with GitHub Pages
 
-1. Create a new GitHub repository (for example, `nikhil-portfolio`).
-2. Upload the contents of this folder to the repository's root. Keep `index.html`, `styles.css`, `script.js`, and `assets/` at the root level.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)`, then choose **Save**.
-6. Wait for the Pages deployment to finish. The public URL will be shown in **Settings → Pages**, usually `https://<your-github-username>.github.io/nikhil-portfolio/`.
-
-Updates pushed to the selected branch will publish automatically. If using a custom domain, add it in the same Pages settings and follow GitHub's DNS instructions.
+1. Upload the contents of this folder to the root of the `nikhil-portfolio` repository, keeping `index.html`, CSS, JavaScript, and the `assets/` folder together.
+2. In the repository, open **Settings → Pages**.
+3. Choose **Deploy from a branch**, select `main` and `/ (root)`, then choose **Save**.
+4. GitHub Pages publishes updates to `https://nikhilb1502.github.io/nikhil-portfolio/` after each commit.
 
 ## Publish with Netlify
 
-1. Sign in to Netlify and choose **Add new site → Import an existing project**.
-2. Connect the GitHub repository containing these files.
-3. For build settings, leave **Build command** blank and set **Publish directory** to `.` (the repository root).
-4. Choose **Deploy site**. Netlify will provide a public `*.netlify.app` URL.
+1. Choose **Add new site → Import an existing project** and connect the GitHub repository.
+2. Leave the build command blank and use `.` as the publish directory.
+3. Deploy the site. Netlify will provide a public URL.
 
-Alternatively, use Netlify's manual deploy flow to drag this project folder (or its ZIP contents) into the deploy area. To update the site, upload the updated folder again or connect a Git repository.
+## Notes and privacy
 
-## Personalize before publishing
+The visitor note form requires no account. It downloads each note as a Markdown file and keeps a local copy in that visitor's browser. The static GitHub Pages site cannot write visitor submissions into this repository or send them to Nikhil on its own. To maintain a shared log, append notes visitors send you to `visitor-notes.md`.
 
-- **Portrait:** `assets/avatar-monogram.svg` is an abstract monogram placeholder and does not depict a person. Replace it with a portrait you have permission to use. In `index.html`, change the `<img>` source in the hero avatar to your image path. No Google profile image was retrievable through the connected account tools during this build, so none is included.
-- **Content:** Check all resume-derived copy, links and dates before publishing. The public contact section includes email and LinkedIn only; it does not display the resume phone number.
-- **Social preview:** If desired, add a social sharing image and an `og:image` meta tag in `index.html`.
-- **Fonts:** The site loads Manrope, DM Mono and Playfair Display from Google Fonts. System fallbacks are provided if those fonts are unavailable.
+The optional GoatCounter integration in `analytics.js` is inactive until `SITE_CODE` is set. Add the public site code from your GoatCounter subdomain to enable anonymous visit counts. Do not add a password or API key.
 
-## Site contents
+## Site files
 
-- `index.html` — all portfolio sections and resume-derived content
-- `styles.css` — responsive visual design, animated diagrams, and reduced-motion support
-- `script.js` — mobile navigation, scroll reveals, and pointer-responsive hero scene
-- `assets/avatar-monogram.svg` — abstract profile placeholder, not a likeness
+- `index.html` — portfolio content and sections
+- `styles.css`, `marking.css`, `guestbook.css` — responsive visual design and motion
+- `script.js` — navigation, reveals, and hero motion
+- `guestbook.js` — section-aware avatar insights and local Markdown note download
+- `analytics.js` — optional GoatCounter visit counter
+- `nikhil-portrait.jpg` — portrait supplied for the portfolio
 - `assets/favicon.svg` — site icon
-
-Content is drawn from the resume provided for this project. The site does not add unsubstantiated business impact figures; the 88% forecasting accuracy is included as stated in the resume.
+- `visitor-notes.md` — optional shared notes log maintained by the site owner
