@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-labelledby="title desc">
+  <title id="title">N monogram portrait placeholder</title>
+  <desc id="desc">Abstract geometric monogram. No human likeness is depicted.</desc>
+  <defs><radialGradient id="g" cx="35%" cy="25%"><stop stop-color="#304d3e"/><stop offset="1" stop-color="#0b1714"/></radialGradient></defs>
+  <circle cx="50" cy="50" r="48" fill="url(#g)" stroke="#c9fb69" stroke-opacity=".75" stroke-width="1.5"/>
+  <circle cx="50" cy="50" r="39" fill="none" stroke="#7ad8b9" stroke-opacity=".5" stroke-dasharray="2 4"/>
+  <path d="M31 69V31l38 38V31" fill="none" stroke="#dff5c2" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <circle cx="76" cy="25" r="3" fill="#c9fb69"/>
+</svg>

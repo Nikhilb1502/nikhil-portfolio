@@ -53,8 +53,8 @@
   const insights = [
     { selector: '.hero', section: 'PROFILE', title: 'Logistics, data, and AI—connected.', copy: 'A path from operational questions to useful digital decisions.', flow: ['OPERATIONS', 'DATA', 'DECISIONS'] },
     { selector: '#work', section: 'SELECTED WORK', title: 'Ideas move from analysis to operations.', copy: 'Freight intelligence, agentic workflow design, routing, trade automation, and digital twins.', flow: ['FREIGHT', 'WORKFLOWS', 'NETWORKS'] },
-    { selector: '#experience', section: 'BOSCH EXPERIENCE', title: 'A progression through data and operations.', copy: 'Data Analyst Intern → Data Analyst & IT Process Intern → Operations Executive.', flow: ['ANALYST', 'PROCESS', 'OPERATIONS'] },
-    { selector: '.capabilities', section: 'STRENGTHS', title: 'A practical technical toolkit.', copy: 'Python, SQL and Snowflake; ML and GenAI; optimization; APIs and cloud delivery.', flow: ['DATA', 'AI / ML', 'DELIVERY'] },
+    { selector: '#experience', section: 'BOSCH EXPERIENCE', title: 'A progression through data and operations.', copy: 'Three roles across freight analytics, foreign trade, logistics workflows, integration and operational delivery.', flow: ['ANALYZE', 'BUILD', 'INTEGRATE'] },
+    { selector: '.capabilities', section: 'STRENGTHS', title: 'A practical technical toolkit.', copy: 'Python and data platforms; applied models and agent tools; logistics analysis; APIs, visualization and delivery.', flow: ['DATA', 'AI / ML', 'DELIVERY'] },
     { selector: '.education', section: 'EDUCATION', title: 'Data science, grounded in continuous learning.', copy: 'M.Sc. Data Science at REVA University · CGPA 9.27/10.', flow: ['FOUNDATION', 'LEARNING', 'APPLICATION'] },
     { selector: '.publications', section: 'PUBLICATIONS', title: 'Research into patterns and integrity.', copy: 'Work on sentiment analysis and FASTag fraud detection.', flow: ['QUESTIONS', 'EVIDENCE', 'RESEARCH'] },
     { selector: '.languages', section: 'HUMAN SIDE', title: 'Four languages. Many ways to connect.', copy: 'English, Kannada, Hindi, and Telugu.', flow: ['ENGLISH', 'KANNADA', 'HINDI · TELUGU'] },

@@ -1,7 +1,10 @@
+/*
+ * Optional privacy-conscious visit statistics via GoatCounter.
+ * No data is sent until a site code is configured below.
+ * Set SITE_CODE to the code shown in your GoatCounter site URL.
+ */
 (() => {
-  // Add the public GoatCounter site code here to enable privacy-conscious visit counts.
-  // Example: if your site is nikhil.goatcounter.com, use "nikhil".
-  const SITE_CODE = "";
+  const SITE_CODE = ""; // Example: "nikhilb1502" for nikhilb1502.goatcounter.com
   if (!SITE_CODE) return;
 
   const counter = document.createElement("script");

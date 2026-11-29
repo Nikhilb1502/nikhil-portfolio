@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nikhilb1502.github.io/nikhil-portfolio/sitemap.xml
